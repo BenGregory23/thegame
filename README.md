@@ -29,7 +29,7 @@
 
 Stack cards in ascending or descending order, use your special moves wisely, and beat the deck together. Can you and your friends achieve the perfect score?
 
-🎯 **[Play theGamo Live →](https://thegamo.yourdomain.com)**
+🎯 **[Play theGamo Live →](https://thegamo.com)**
 
 ---
 
